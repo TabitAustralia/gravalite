@@ -6,13 +6,19 @@ A small, fast settings app for GravaStar Mercury keyboards on Windows. **Website
 
 ## Download
 
-1. Download **GravaLite-Windows.zip** from the [GravaLite website](https://tabitaustralia.github.io/gravalite/), or [download it directly](https://github.com/TabitAustralia/gravalite/releases/latest/download/GravaLite-Windows.zip).
-2. Unzip it anywhere, for example your Documents folder.
-3. Run **GravaLite.exe** with the keyboard plugged in by USB.
+1. Download **GravaLite-Setup.exe** from the [GravaLite website](https://tabitaustralia.github.io/gravalite/), or [download it directly](https://github.com/TabitAustralia/gravalite/releases/latest/download/GravaLite-Setup.exe).
+2. Open it and click **Install**. It installs just for you, with no admin rights, and adds GravaLite to your Start menu.
+3. Plug your keyboard in by USB. GravaLite opens and walks you through setting it up.
 
-Windows may show **"Windows protected your PC"** the first time, because the app isn't code-signed. Click **More info**, then **Run anyway**.
+Windows may show **"Windows protected your PC"** the first time, because the app isn't code-signed. Click **More info**, then **Run anyway**. If your browser says the file isn't commonly downloaded, choose **Keep**.
 
-GravaLite updates itself. When a new version is out, an Update button appears in the app.
+Prefer no installer? [GravaLite-Windows.zip](https://github.com/TabitAustralia/gravalite/releases/latest/download/GravaLite-Windows.zip) is the same app: unzip it anywhere and run **GravaLite.exe**.
+
+To uninstall, open Windows **Settings → Apps → Installed apps**, find GravaLite and choose **Uninstall**.
+
+### Updates
+
+GravaLite updates itself. Most updates download in the background and wait until you choose to restart, so you can skip them. **Critical** updates fix something important: they install straight away and can't be turned off.
 
 ## Keyboards
 
@@ -35,7 +41,7 @@ On the V60, V75 Pro/Lite/PC and V98, Mod-Tap, Snap Tap, macros and profile copyi
 - **Mod-Tap, Snap Tap and macros** (Mercury V75 HE).
 - **Profiles:** the keyboard's four onboard profiles, renamed and switched from the app, applied to several at once, or copied from one to another.
 - **Games:** switches to a chosen profile when a game opens and back when it closes.
-- **Looks:** over 20 themes, including one that matches your keyboard's lighting.
+- **Looks:** 10 colour themes, including one that follows your keyboard's lighting.
 - **Hand-off to SignalRGB:** leaves the lighting alone while SignalRGB is in charge.
 - Starts with Windows and sits in the tray, if you want.
 
