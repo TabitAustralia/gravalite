@@ -1,12 +1,12 @@
 # GravaLite
 
-A small, fast settings app for GravaStar Mercury keyboards on Windows. It does what the GravaStar website does, and adds a few things it can't, like switching profiles automatically when you open a game.
+A small, fast settings app for GravaStar Mercury keyboards on Windows. **Website: [tabitaustralia.github.io/gravalite](https://tabitaustralia.github.io/gravalite/)** It does what the GravaStar website does, and adds a few things it can't, like switching profiles automatically when you open a game.
 
 > **Unofficial.** GravaLite is a fan-made app. It is not made, endorsed or supported by GravaStar. "GravaStar" and "Mercury" are trademarks of their owners and are used here only to say which keyboards the app works with.
 
 ## Download
 
-1. Open [Releases](../../releases/latest) and download **GravaLite-Windows.zip**.
+1. Download **GravaLite-Windows.zip** from the [GravaLite website](https://tabitaustralia.github.io/gravalite/), or [download it directly](https://github.com/TabitAustralia/gravalite/releases/latest/download/GravaLite-Windows.zip).
 2. Unzip it anywhere, for example your Documents folder.
 3. Run **GravaLite.exe** with the keyboard plugged in by USB.
 
